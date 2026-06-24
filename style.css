@@ -1,0 +1,223 @@
+
+
+footer{
+    border: 2px solid black;
+    margin: 10px;
+    padding: 20px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #081b4b;
+    padding: 20px 50px;
+}
+nav{
+    display: flex;
+    gap: 20px;
+}
+nav a{
+    text-decoration: none;
+    color:white;
+}
+header h1{
+    color: white;
+}
+#home{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px;
+    border: none;
+}
+.home-left{
+    flex: 1;
+}
+
+.home-right{
+    flex: 1;
+    text-align: right;
+}
+.home-right img{
+    width: 350px;
+    border-radius: 50%;
+    
+}
+.home-left h1{
+    font-size: 3rem;
+}
+.home-left h3{
+    font-size: 1.5rem;
+}
+.home-left button{
+    padding: 12px 25px;
+    margin-right: 10px;
+    border-radius: 5px;
+    cursor:pointer;
+}
+.btn-primary{
+    background-color: #5a42d4;
+    color: white;
+    border: none;
+}
+.btn-secondary{
+    background-color: white;
+    color: #5a42d4;
+    border: 1px solid #5a42d4;
+}
+#about{
+    display:flex;
+     gap:20px;
+    padding:73px;
+    border: none;
+}
+.about-left{
+    flex: 1;   
+}
+.about-right{
+    flex: 2;  
+    
+}
+.eduTable{
+    width:100%;
+    /* border-collapse:collapse; */
+}
+th,
+td{
+    border:1px solid lightgray;
+    padding:12px;
+}
+th{
+    background-color:#5a42d4;
+    color:white;
+}
+.about-right h2{
+    text-align: center; 
+    margin-left:10px;
+}
+#skills-projects{
+    display:flex;
+    gap:30px;
+    padding:50px;
+    border: none;
+}
+
+.skills-left{
+    flex:1;
+}
+
+.projects-right{
+    flex:2;
+}
+.skills-projects{
+    display:flex;
+    gap:40px;
+    padding:73px;
+}
+.skills-left{
+    flex:1;
+}
+.projects-right{
+    flex:2;
+}
+.project-card{
+    border:1px solid lightgray;
+    border-radius:10px;
+    padding:20px;
+    margin-bottom:20px;
+}
+.skill{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.skill span:first-child{
+    width:120px;
+}
+.progress{
+    width:150px;
+    height:8px;
+    background:#ddd;
+    border-radius:10px;
+}
+.java{
+    width:90%;
+    height:100%;
+    background:#5a42d4;
+    border-radius:10px;
+}
+.sql{
+    width:85%;
+    height:100%;
+    background:#5a42d4;
+    border-radius:10px;
+}
+.python{
+    width:80%;
+    height:100%;
+    background:#5a42d4;
+    border-radius:10px;
+}
+.python{
+    width:30%;
+    height:100%;
+    background:#5a42d4;
+    border-radius:10px;
+}
+.kafka{
+    width:40%;
+    height:100%;
+    background:#5a42d4;
+    border-radius:10px;
+}
+.druid{
+    width:80%;
+    height:100%;
+    background:#5a42d4;
+    border-radius:10px;
+}
+.git{
+    width:70%;
+    height:100%;
+    background:#5a42d4;
+    border-radius:10px;
+}
+#contact{
+    display:flex;
+    gap:40px;
+    padding:73px;
+}
+.contact-left{
+    flex:2;
+}
+.contact-right{
+    flex:1;
+}
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+input,
+textarea{
+    padding:12px;
+    border:1px solid lightgray;
+    border-radius:5px;
+}
+form button{
+    width:180px;
+    padding:12px;
+    border:none;
+    border-radius:5px;
+    background:#5a42d4;
+    color:white;
+    cursor:pointer;
+}
+footer{
+    text-align:center;
+    background:#081b4b;
+    color:white;
+    padding:20px;
+}
